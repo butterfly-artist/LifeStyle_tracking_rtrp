@@ -1,0 +1,10 @@
+Flask
+Flask-CORS
+pandas
+scikit-learn
+xgboost
+joblib
+numpy
+flask-jwt-extended
+flask-bcrypt
+flask-sqlalchemy

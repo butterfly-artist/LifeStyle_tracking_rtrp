@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mfp-teal: #64ffda;
+  --color-mfp-purple: #9b59b6;
+  --color-mfp-orange: #f39c12;
+  --color-mfp-navy: #0a192f;
+  --color-mfp-green: #27ae60;
+  --color-mfp-red: #e74c3c;
+  --color-mfp-amber: #f59e0b;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #1a202c;
+}
+
+.recharts-responsive-container {
+  min-height: 100px;
+}
+
+/* Custom animated circular progress */
+.progress-ring__circle {
+  transition: stroke-dashoffset 0.8s ease-in-out;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
