@@ -2,6 +2,8 @@
 
 A full-stack web application built with React (frontend) and Python Flask (backend) that analyzes Fitbit tracker data (daily steps, sleep duration, calories burned) to generate personalized lifestyle health scores and actionable recommendations.
 
+
+
 ## Tech Stack
 - **Frontend**: React (Vite), Tailwind CSS, Recharts for visualizations, Axios, Lucide React (Icons).
 - **Backend**: Python Flask, Pandas, Scikit-Learn, XGBoost, Joblib, Flask-CORS.
